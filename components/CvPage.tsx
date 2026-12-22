@@ -170,6 +170,21 @@ export default function CvPage({ cv }: { cv: Cv }) {
           <ul className="cards">
             {cv.projects.map((p) => (
               <li key={p.name} className="card">
+                <div className="card-shot">
+                  {p.image ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={`${base}projects/${p.image}.webp`}
+                      width={800}
+                      height={500}
+                      loading="lazy"
+                      decoding="async"
+                      alt={cv.locale === "fr" ? `Aperçu du projet ${p.name}` : `${p.name} project preview`}
+                    />
+                  ) : (
+                    <span aria-hidden="true">{p.name}</span>
+                  )}
+                </div>
                 <div className="card-top">
                   <span className={`pill pill-${p.status}`}>{l.status[p.status]}</span>
                   <span className="card-year">{p.year}</span>

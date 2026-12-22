@@ -20,6 +20,8 @@ type Entry = { period: string; title: string; place: string; points: string[] };
 
 type Project = {
   name: string;
+  /** File in public/projects, without extension. */
+  image?: string;
   year: string;
   status: Status;
   description: string;
@@ -105,7 +107,7 @@ const links = {
   tips: "https://github.com/yasdev08/tips-prediction",
   sorting: "https://github.com/yasdev08/sorting-algos",
   scriptily: "https://github.com/yasdev08/scriptily",
-  mbpub: "https://brahimpub.vercel.app",
+  mbpub: "https://github.com/yasdev08/brahimpub",
   wonder: "https://wonderfood-menu.vercel.app",
   meat: "https://meatlove.vercel.app",
   eyup: "https://eyup-sultane.vercel.app",
@@ -195,7 +197,7 @@ export const fr: Cv = {
   intro:
     "Titulaire d'une licence en informatique, je conçois et livre depuis 2023 des sites et applications web pour des commerces algériens, et je développe des projets personnels en apprentissage automatique. Je souhaite intégrer un Master en France pour approfondir le génie logiciel, le développement web et mobile et le cloud, avec une première expérience en entreprise par le stage.",
   facts: [
-    { value: "2023", label: "Freelance web depuis" },
+    { value: "2023", label: "Projets web depuis" },
     { value: "M2", label: "Systèmes Intelligents, en cours" },
     { value: "3", label: "Langues : arabe, français, anglais" },
   ],
@@ -228,7 +230,7 @@ export const fr: Cv = {
     status: { live: "En ligne", progress: "En cours", done: "Terminé", academic: "Académique" },
   },
   softSkills: [
-    { name: "Relation client", proof: "Recueil du besoin, devis et suivi de commandes chez MB Pub ; accompagnement de clients freelance de la proposition à la mise en ligne." },
+    { name: "Relation client", proof: "Recueil du besoin, devis et suivi de commandes chez MB Pub ; accompagnement de commerces locaux de la proposition à la mise en ligne." },
     { name: "Autonomie", proof: "Gestion seul de projets web de bout en bout depuis 2023, de la négociation au déploiement." },
     { name: "Adaptabilité", proof: "Passage du développement web à la production en atelier (CNC, plotter, enseignes LED) en quelques mois." },
     { name: "Travail en équipe", proof: "Coordination quotidienne entre les clients, le gérant et l'atelier de fabrication." },
@@ -268,9 +270,9 @@ export const fr: Cv = {
     {
       period: "Juin – nov. 2026",
       title: "Conception graphique, production et développement web",
-      place: "MB Pub, agence de signalétique et d'impression, Oran",
+      place: "Collaboration avec MB Pub, agence de signalétique et d'impression, Oran",
       points: [
-        "Conception du site vitrine de l'agence en Next.js (brahimpub.vercel.app)",
+        "Conception du site vitrine de l'agence en Next.js",
         "Maquettes et fichiers de production sous CorelDRAW ; préparation des fichiers de découpe CNC",
         "Découpe sur routeur CNC et plotter : Alucobond, Forex/PVC, plexiglas, vinyle ; enseignes et lettres lumineuses LED",
         "Accueil des clients, devis, suivi des commandes et coordination avec l'atelier",
@@ -278,13 +280,14 @@ export const fr: Cv = {
     },
     {
       period: "Depuis 2023",
-      title: "Développeur web indépendant",
-      place: "YESIR DESIGN, Oran et Mascara",
+      title: "Réalisations web pour des commerces locaux",
+      place: "Projets ponctuels, sans statut d'auto-entrepreneur, Oran et Mascara",
       points: [
         "Menus digitaux par QR code pour des restaurants : Wonder Food, Meat Love, Eyüp Sultan (bilingue français-arabe)",
         "Site de prise de rendez-vous pour le salon Maison Mia, Oran",
         "Recueil du besoin, proposition commerciale, développement, déploiement sur Vercel et suivi du client",
         "Campagnes Meta Ads et supports visuels pour des commerces locaux",
+        "Réalisations publiées sous la marque YESIR DESIGN",
       ],
     },
     {
@@ -295,22 +298,22 @@ export const fr: Cv = {
     },
   ],
   projects: [
-    { name: "YESIR DESIGN", year: "2026", status: "live", description: "Site de ma marque de services web et signalétique, en français, arabe (RTL) et anglais.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/fr`, linkLabel: "Voir le site" },
-    { name: "Meat Love", year: "2026", status: "live", description: "Menu en ligne d'un restaurant smokehouse et grill : photos, prix, noms en français et en arabe, commande et appel.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.meat, linkLabel: "Voir le site" },
-    { name: "Wonder Food's Maraval", year: "2026", status: "live", description: "Menu QR mobile d'une enseigne de crêpes, gaufres et desserts à Oran, avec catégories, photos et prix.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.wonder, linkLabel: "Voir le site" },
-    { name: "Eyüp Sultan", year: "2026", status: "live", description: "Menu digital bilingue français-arabe pour un restaurant de grillades, consultable par QR code.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.eyup, linkLabel: "Voir le site" },
-    { name: "Maison Mia", year: "2026", status: "live", description: "Page mobile de prise de rendez-vous pour un salon de coiffure et d'esthétique à Oran : WhatsApp, appel et itinéraire.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.mia, linkLabel: "Voir le site" },
-    { name: "Bendenia Food", year: "2026", status: "live", description: "Page mobile de commande par WhatsApp pour un restaurant à Oran.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.bendenia, linkLabel: "Voir le site" },
-    { name: "Cyno Protection Service", year: "2024", status: "done", description: "Site vitrine d'une société de sécurité privée en France : services, demande de devis et contact WhatsApp.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/fr/projets/cyno-protection-service`, linkLabel: "Voir le projet" },
-    { name: "Maison Crousty", year: "2026", status: "done", description: "Menu animé sur trois écrans TV 4K pour le comptoir d'un fast-food à Oran, avec photos et prix.", stack: ["Menu TV", "Animation 4K"], href: `${links.yesir}/fr/projets/maison-crousty`, linkLabel: "Voir le projet" },
-    { name: "Dr Meglali", year: "2026", status: "done", description: "Enseigne en lettres 3D rétroéclairées pour un cabinet médical à Oran : du croquis du client à la maquette 3D, puis à la pose.", stack: ["Maquette 3D", "Lettres LED"], href: `${links.yesir}/fr/projets/dr-meglali`, linkLabel: "Voir le projet" },
+    { name: "YESIR DESIGN", image: "yesir-design", year: "2026", status: "live", description: "Site qui présente mes réalisations web et signalétique, en français, arabe (RTL) et anglais.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/fr`, linkLabel: "Voir le site" },
+    { name: "Meat Love", image: "meat-love", year: "2026", status: "live", description: "Menu en ligne d'un restaurant smokehouse et grill : photos, prix, noms en français et en arabe, commande et appel.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.meat, linkLabel: "Voir le site" },
+    { name: "Wonder Food's Maraval", image: "wonder-food", year: "2026", status: "live", description: "Menu QR mobile d'une enseigne de crêpes, gaufres et desserts à Oran, avec catégories, photos et prix.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.wonder, linkLabel: "Voir le site" },
+    { name: "Eyüp Sultan", image: "eyup-sultan", year: "2026", status: "live", description: "Menu digital bilingue français-arabe pour un restaurant de grillades, consultable par QR code.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.eyup, linkLabel: "Voir le site" },
+    { name: "Maison Mia", image: "maison-mia", year: "2026", status: "live", description: "Page mobile de prise de rendez-vous pour un salon de coiffure et d'esthétique à Oran : WhatsApp, appel et itinéraire.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.mia, linkLabel: "Voir le site" },
+    { name: "Bendenia Food", image: "bendenia-food", year: "2026", status: "live", description: "Page mobile de commande par WhatsApp pour un restaurant à Oran.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.bendenia, linkLabel: "Voir le site" },
+    { name: "Cyno Protection Service", image: "cyno", year: "2024", status: "done", description: "Site vitrine d'une société de sécurité privée en France : services, demande de devis et contact WhatsApp.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/fr/projets/cyno-protection-service`, linkLabel: "Voir le projet" },
+    { name: "Maison Crousty", image: "maison-crousty", year: "2026", status: "done", description: "Menu animé sur trois écrans TV 4K pour le comptoir d'un fast-food à Oran, avec photos et prix.", stack: ["Menu TV", "Animation 4K"], href: `${links.yesir}/fr/projets/maison-crousty`, linkLabel: "Voir le projet" },
+    { name: "Dr Meglali", image: "dr-meglali", year: "2026", status: "done", description: "Enseigne en lettres 3D rétroéclairées pour un cabinet médical à Oran : du croquis du client à la maquette 3D, puis à la pose.", stack: ["Maquette 3D", "Lettres LED"], href: `${links.yesir}/fr/projets/dr-meglali`, linkLabel: "Voir le projet" },
     { name: "3D Sign Studio", year: "2026", status: "live", description: "Studio en ligne de visualisation 3D d'enseignes pour les agences de signalétique, avec une version Pro par abonnement.", stack: ["Application web 3D"], href: links.studio, linkLabel: "Ouvrir le studio" },
-    { name: "StoreIQ", year: "2026", status: "progress", description: "Application de bureau hors-ligne de gestion de stock pour les petits commerces.", stack: ["Tauri (Rust)", "React", "SQLite"], href: links.storeiq, linkLabel: "Code source" },
+    { name: "StoreIQ", image: "storeiq", year: "2026", status: "progress", description: "Application de bureau hors-ligne de gestion de stock pour les petits commerces.", stack: ["Tauri (Rust)", "React", "SQLite"], href: links.storeiq, linkLabel: "Code source" },
     { name: "SoukB2B", year: "2026", status: "progress", description: "Place de marché B2B qui relie fournisseurs et e-commerçants algériens.", stack: ["Next.js", "Supabase"], href: links.souk, linkLabel: "Code source" },
-    { name: "Site MB Pub", year: "2026", status: "live", description: "Site vitrine et portfolio d'une agence de signalétique et d'impression à Oran.", stack: ["Next.js"], href: links.mbpub, linkLabel: "Voir le site" },
-    { name: "Tips Prediction", year: "2026", status: "done", description: "Machine learning de bout en bout : comparaison de modèles de régression pour prédire un pourboire, avec une interface de démonstration.", stack: ["Python", "Gradio"], href: links.tips, linkLabel: "Code source" },
-    { name: "Sorting Algorithms Analyser", year: "2025", status: "done", description: "Comparaison et visualisation des performances d'algorithmes de tri selon la taille des données.", stack: ["Next.js", "TypeScript"], href: links.sorting, linkLabel: "Code source" },
-    { name: "Scriptily", year: "2024", status: "done", description: "Générateur de scripts publicitaires par IA pour des produits e-commerce.", stack: ["Hugging Face (GPT-2, T5)", "TypeScript"], href: links.scriptily, linkLabel: "Code source" },
+    { name: "Site MB Pub", image: "mb-pub", year: "2026", status: "done", description: "Site vitrine et portfolio d'une agence de signalétique et d'impression à Oran.", stack: ["Next.js"], href: links.mbpub, linkLabel: "Code source" },
+    { name: "Tips Prediction", image: "tips-prediction", year: "2026", status: "done", description: "Machine learning de bout en bout : comparaison de modèles de régression pour prédire un pourboire, avec une interface de démonstration.", stack: ["Python", "Gradio"], href: links.tips, linkLabel: "Code source" },
+    { name: "Sorting Algorithms Analyser", image: "sorting-algos", year: "2025", status: "done", description: "Comparaison et visualisation des performances d'algorithmes de tri selon la taille des données.", stack: ["Next.js", "TypeScript"], href: links.sorting, linkLabel: "Code source" },
+    { name: "Scriptily", image: "scriptily", year: "2024", status: "done", description: "Générateur de scripts publicitaires par IA pour des produits e-commerce.", stack: ["Hugging Face (GPT-2, T5)", "TypeScript"], href: links.scriptily, linkLabel: "Code source" },
     { name: "Swift Click", year: "2023", status: "academic", description: "Plateforme de dropshipping, projet de fin d'études de licence.", stack: ["Application web"] },
   ],
   work: workBase.map((w) => ({ ...w, spec: specFr[w.file] })),
@@ -352,7 +355,7 @@ export const en: Cv = {
   intro:
     "I hold a Bachelor's degree in computer science. Since 2023 I have designed and shipped websites and web applications for Algerian businesses, and I build personal machine learning projects. I am applying to a Master's programme abroad to go deeper into software engineering, web and mobile development and cloud, with a first industry experience through the internship.",
   facts: [
-    { value: "2023", label: "Freelance web since" },
+    { value: "2023", label: "Web projects since" },
     { value: "M2", label: "Intelligent Systems, in progress" },
     { value: "3", label: "Languages: Arabic, French, English" },
   ],
@@ -385,7 +388,7 @@ export const en: Cv = {
     status: { live: "Live", progress: "In progress", done: "Completed", academic: "Academic" },
   },
   softSkills: [
-    { name: "Client relations", proof: "Requirements, quotations and order follow-up at MB Pub; guiding freelance clients from proposal to launch." },
+    { name: "Client relations", proof: "Requirements, quotations and order follow-up at MB Pub; guiding local businesses from proposal to launch." },
     { name: "Autonomy", proof: "Running web projects alone end to end since 2023, from negotiation to deployment." },
     { name: "Adaptability", proof: "Moved from web development to workshop production (CNC, plotter, LED signs) within a few months." },
     { name: "Teamwork", proof: "Daily coordination between clients, the manager and the fabrication workshop." },
@@ -425,9 +428,9 @@ export const en: Cv = {
     {
       period: "June – Nov. 2026",
       title: "Graphic design, production and web development",
-      place: "MB Pub, signage and printing agency, Oran",
+      place: "Collaboration with MB Pub, signage and printing agency, Oran",
       points: [
-        "Built the agency's website in Next.js (brahimpub.vercel.app)",
+        "Built the agency's website in Next.js",
         "Mock-ups and production files in CorelDRAW; CNC cutting file preparation",
         "CNC router and plotter cutting: aluminium composite, PVC foam board, acrylic, vinyl; LED signs and channel letters",
         "Client intake, quotations, order follow-up and coordination with the workshop",
@@ -435,13 +438,14 @@ export const en: Cv = {
     },
     {
       period: "Since 2023",
-      title: "Freelance web developer",
-      place: "YESIR DESIGN, Oran and Mascara",
+      title: "Web projects for local businesses",
+      place: "One-off projects, without registered self-employed status, Oran and Mascara",
       points: [
         "QR-code digital menus for restaurants: Wonder Food, Meat Love, Eyüp Sultan (French and Arabic)",
         "Booking site for the Maison Mia salon, Oran",
         "Requirements, commercial proposal, development, deployment on Vercel and client follow-up",
         "Meta Ads campaigns and visual assets for local businesses",
+        "Work published under the YESIR DESIGN name",
       ],
     },
     {
@@ -452,22 +456,22 @@ export const en: Cv = {
     },
   ],
   projects: [
-    { name: "YESIR DESIGN", year: "2026", status: "live", description: "Website for my web and signage services brand, in French, Arabic (RTL) and English.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/en`, linkLabel: "Visit site" },
-    { name: "Meat Love", year: "2026", status: "live", description: "Online menu for a smokehouse and grill restaurant: photos, prices, dish names in French and Arabic, ordering and call buttons.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.meat, linkLabel: "Visit site" },
-    { name: "Wonder Food's Maraval", year: "2026", status: "live", description: "Mobile QR menu for a crêpe, waffle and dessert shop in Oran, with categories, photos and prices.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.wonder, linkLabel: "Visit site" },
-    { name: "Eyüp Sultan", year: "2026", status: "live", description: "Bilingual French and Arabic digital menu for a grill restaurant, opened by QR code.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.eyup, linkLabel: "Visit site" },
-    { name: "Maison Mia", year: "2026", status: "live", description: "Mobile booking page for a hair and beauty salon in Oran: WhatsApp, call and directions.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.mia, linkLabel: "Visit site" },
-    { name: "Bendenia Food", year: "2026", status: "live", description: "Mobile WhatsApp ordering page for a restaurant in Oran.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.bendenia, linkLabel: "Visit site" },
-    { name: "Cyno Protection Service", year: "2024", status: "done", description: "Business website for a private security company in France: services, quote requests and WhatsApp contact.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/en/projets/cyno-protection-service`, linkLabel: "View project" },
-    { name: "Maison Crousty", year: "2026", status: "done", description: "Animated menu on three 4K TV screens for the counter of a fast-food restaurant in Oran, with photos and prices.", stack: ["TV menu", "4K animation"], href: `${links.yesir}/en/projets/maison-crousty`, linkLabel: "View project" },
-    { name: "Dr Meglali", year: "2026", status: "done", description: "Backlit 3D-letter sign for a medical practice in Oran: from the client's sketch to a 3D mock-up, then installation.", stack: ["3D mock-up", "LED letters"], href: `${links.yesir}/en/projets/dr-meglali`, linkLabel: "View project" },
+    { name: "YESIR DESIGN", image: "yesir-design", year: "2026", status: "live", description: "Website presenting my web and signage work, in French, Arabic (RTL) and English.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/en`, linkLabel: "Visit site" },
+    { name: "Meat Love", image: "meat-love", year: "2026", status: "live", description: "Online menu for a smokehouse and grill restaurant: photos, prices, dish names in French and Arabic, ordering and call buttons.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.meat, linkLabel: "Visit site" },
+    { name: "Wonder Food's Maraval", image: "wonder-food", year: "2026", status: "live", description: "Mobile QR menu for a crêpe, waffle and dessert shop in Oran, with categories, photos and prices.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.wonder, linkLabel: "Visit site" },
+    { name: "Eyüp Sultan", image: "eyup-sultan", year: "2026", status: "live", description: "Bilingual French and Arabic digital menu for a grill restaurant, opened by QR code.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.eyup, linkLabel: "Visit site" },
+    { name: "Maison Mia", image: "maison-mia", year: "2026", status: "live", description: "Mobile booking page for a hair and beauty salon in Oran: WhatsApp, call and directions.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.mia, linkLabel: "Visit site" },
+    { name: "Bendenia Food", image: "bendenia-food", year: "2026", status: "live", description: "Mobile WhatsApp ordering page for a restaurant in Oran.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.bendenia, linkLabel: "Visit site" },
+    { name: "Cyno Protection Service", image: "cyno", year: "2024", status: "done", description: "Business website for a private security company in France: services, quote requests and WhatsApp contact.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/en/projets/cyno-protection-service`, linkLabel: "View project" },
+    { name: "Maison Crousty", image: "maison-crousty", year: "2026", status: "done", description: "Animated menu on three 4K TV screens for the counter of a fast-food restaurant in Oran, with photos and prices.", stack: ["TV menu", "4K animation"], href: `${links.yesir}/en/projets/maison-crousty`, linkLabel: "View project" },
+    { name: "Dr Meglali", image: "dr-meglali", year: "2026", status: "done", description: "Backlit 3D-letter sign for a medical practice in Oran: from the client's sketch to a 3D mock-up, then installation.", stack: ["3D mock-up", "LED letters"], href: `${links.yesir}/en/projets/dr-meglali`, linkLabel: "View project" },
     { name: "3D Sign Studio", year: "2026", status: "live", description: "Online studio for 3D visualisation of signs, built for signage agencies, with a subscription Pro plan.", stack: ["3D web application"], href: links.studio, linkLabel: "Open the studio" },
-    { name: "StoreIQ", year: "2026", status: "progress", description: "Offline desktop inventory management application for small shops.", stack: ["Tauri (Rust)", "React", "SQLite"], href: links.storeiq, linkLabel: "Source code" },
+    { name: "StoreIQ", image: "storeiq", year: "2026", status: "progress", description: "Offline desktop inventory management application for small shops.", stack: ["Tauri (Rust)", "React", "SQLite"], href: links.storeiq, linkLabel: "Source code" },
     { name: "SoukB2B", year: "2026", status: "progress", description: "B2B marketplace connecting suppliers and e-commerce sellers in Algeria.", stack: ["Next.js", "Supabase"], href: links.souk, linkLabel: "Source code" },
-    { name: "MB Pub website", year: "2026", status: "live", description: "Website and portfolio for a signage and printing agency in Oran.", stack: ["Next.js"], href: links.mbpub, linkLabel: "Visit site" },
-    { name: "Tips Prediction", year: "2026", status: "done", description: "End-to-end machine learning project comparing regression models to predict restaurant tips, with a demo interface.", stack: ["Python", "Gradio"], href: links.tips, linkLabel: "Source code" },
-    { name: "Sorting Algorithms Analyser", year: "2025", status: "done", description: "Compares and visualises the performance of sorting algorithms across input sizes.", stack: ["Next.js", "TypeScript"], href: links.sorting, linkLabel: "Source code" },
-    { name: "Scriptily", year: "2024", status: "done", description: "AI generator of advertising scripts for e-commerce products.", stack: ["Hugging Face (GPT-2, T5)", "TypeScript"], href: links.scriptily, linkLabel: "Source code" },
+    { name: "MB Pub website", image: "mb-pub", year: "2026", status: "done", description: "Website and portfolio for a signage and printing agency in Oran.", stack: ["Next.js"], href: links.mbpub, linkLabel: "Source code" },
+    { name: "Tips Prediction", image: "tips-prediction", year: "2026", status: "done", description: "End-to-end machine learning project comparing regression models to predict restaurant tips, with a demo interface.", stack: ["Python", "Gradio"], href: links.tips, linkLabel: "Source code" },
+    { name: "Sorting Algorithms Analyser", image: "sorting-algos", year: "2025", status: "done", description: "Compares and visualises the performance of sorting algorithms across input sizes.", stack: ["Next.js", "TypeScript"], href: links.sorting, linkLabel: "Source code" },
+    { name: "Scriptily", image: "scriptily", year: "2024", status: "done", description: "AI generator of advertising scripts for e-commerce products.", stack: ["Hugging Face (GPT-2, T5)", "TypeScript"], href: links.scriptily, linkLabel: "Source code" },
     { name: "Swift Click", year: "2023", status: "academic", description: "Dropshipping platform, Bachelor's final-year project.", stack: ["Web application"] },
   ],
   work: workBase.map((w) => ({ ...w, spec: specEn[w.file] })),

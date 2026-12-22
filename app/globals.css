@@ -544,6 +544,32 @@ a {
   border-color: rgba(143, 176, 255, 0.4);
 }
 
+.card-shot {
+  aspect-ratio: 16 / 10;
+  margin: -22px -22px 8px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 32px 32px,
+    radial-gradient(circle at 50% 50%, rgba(43, 99, 240, 0.35), transparent 70%);
+}
+
+.card-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-shot span {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
 .card-top {
   display: flex;
   justify-content: space-between;
