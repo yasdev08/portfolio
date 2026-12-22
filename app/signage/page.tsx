@@ -13,7 +13,8 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
-  openGraph: { title, description, url: "https://yasserm.vercel.app/signage/", type: "profile", locale: "en_US" },
+  openGraph: { title, description, url: "https://yasserm.vercel.app/signage/", type: "profile", locale: "en_US", images: ["/og.png"] },
+  twitter: { card: "summary_large_image" },
   alternates: { canonical: "/signage/" },
 };
 
@@ -91,7 +92,7 @@ export default function SignagePage() {
             From client brief to <em>installed sign.</em>
           </h1>
           <p className="hero-text">
-            Sign designer &amp; production coordinator at MB Pub (Oran). Design in CorelDRAW, quotations, production
+            Sign designer &amp; production coordinator at MB Pub (Oran), June to November 2026. Design in CorelDRAW, quotations, production
             files, fabrication and coordination of production and installation.
           </p>
           <p className="signage-materials">Materials: acrylic (PMMA), ACM (Alucobond), Forex/PVC, vinyl, LED.</p>

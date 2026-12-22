@@ -85,6 +85,9 @@ export default function CvPage({ cv }: { cv: Cv }) {
               <a href="#contact" className="btn btn-ghost">
                 {cv.ctaSecondary}
               </a>
+              <a href={`${base}cv.pdf`} className="btn btn-ghost">
+                {cv.ctaCv}
+              </a>
             </div>
           </div>
 
@@ -188,6 +191,11 @@ export default function CvPage({ cv }: { cv: Cv }) {
         <section id="work" className="sec">
           <SectionHead n="04" label={l.work} title={l.workTitle} lead={l.workLead} />
           <WorkWall cv={cv} base={base} />
+          <p>
+            <a className="card-link" href={`${base}signage/`} hrefLang="en">
+              {cv.signageLink} <span aria-hidden="true">→</span>
+            </a>
+          </p>
         </section>
 
         {/* Experience */}

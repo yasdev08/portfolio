@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     url: "https://yasserm.vercel.app/en/",
     type: "profile",
     locale: "en_US",
+    images: ["/og.png"],
   },
   alternates: {
     canonical: "/en/",

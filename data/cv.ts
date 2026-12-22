@@ -53,6 +53,8 @@ export type Cv = {
   heroText: string;
   ctaPrimary: string;
   ctaSecondary: string;
+  ctaCv: string;
+  signageLink: string;
   figCaption: string;
   figHint: string;
   disciplines: string[];
@@ -104,6 +106,11 @@ const links = {
   sorting: "https://github.com/yasdev08/sorting-algos",
   scriptily: "https://github.com/yasdev08/scriptily",
   mbpub: "https://brahimpub.vercel.app",
+  wonder: "https://wonderfood-menu.vercel.app",
+  meat: "https://meatlove.vercel.app",
+  eyup: "https://eyup-sultane.vercel.app",
+  mia: "https://maisonmia.vercel.app",
+  bendenia: "https://bendenia-food.vercel.app",
 };
 
 // Photos of work produced at MB Pub, Oran (2026). Sizes are the print sizes on the production files.
@@ -174,9 +181,11 @@ export const fr: Cv = {
   heroLead: "Je code pour l'écran",
   heroAccent: "et pour la rue.",
   heroText:
-    "Je conçois des sites et applications web pour des commerces algériens depuis 2023, et je prépare des enseignes en atelier. Je cherche un Master en France pour aller plus loin en génie logiciel.",
+    "Je conçois des sites et applications web pour des commerces algériens depuis 2023, et j'ai préparé des enseignes en atelier en 2026. Je cherche un Master en France pour aller plus loin en génie logiciel.",
   ctaPrimary: "Voir les projets",
   ctaSecondary: "Me contacter",
+  ctaCv: "CV (PDF)",
+  signageLink: "Portfolio signalétique complet (en anglais)",
   figCaption: "FIG. 01 — Initiales en lettres boîtiers lumineuses",
   figHint: "Glissez pour tourner",
   disciplines: ["Web", "IA", "Signalétique"],
@@ -200,7 +209,7 @@ export const fr: Cv = {
     work: "Atelier",
     workTitle: "De l'écran à la façade.",
     workLead:
-      "Réalisations de MB Pub à Oran en 2026, où je prépare les maquettes et les fichiers de production et je travaille en atelier. Les tailles sont celles des fichiers d'impression.",
+      "Réalisations de MB Pub à Oran en 2026, où j'ai préparé les maquettes et les fichiers de production et travaillé en atelier. Les tailles sont celles des fichiers d'impression.",
     skills: "Compétences",
     languages: "Langues",
     contact: "Contact",
@@ -214,7 +223,7 @@ export const fr: Cv = {
     all: "Tout",
     installed: "Installé",
     print: "Fichiers d'impression",
-    updated: "Mis à jour en novembre 2026",
+    updated: "Mis à jour en décembre 2026",
     status: { live: "En ligne", progress: "En cours", done: "Terminé", academic: "Académique" },
   },
   softSkills: [
@@ -256,7 +265,7 @@ export const fr: Cv = {
   ],
   experience: [
     {
-      period: "Depuis juin 2026",
+      period: "Juin – nov. 2026",
       title: "Conception graphique, production et développement web",
       place: "MB Pub, agence de signalétique et d'impression, Oran",
       points: [
@@ -285,6 +294,11 @@ export const fr: Cv = {
     },
   ],
   projects: [
+    { name: "Meat Love", year: "2026", status: "live", description: "Menu en ligne d'un restaurant smokehouse et grill : photos, prix, noms en français et en arabe, commande et appel.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.meat, linkLabel: "Voir le site" },
+    { name: "Wonder Food's Maraval", year: "2026", status: "live", description: "Menu QR mobile d'une enseigne de crêpes, gaufres et desserts à Oran, avec catégories, photos et prix.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.wonder, linkLabel: "Voir le site" },
+    { name: "Eyüp Sultan", year: "2026", status: "live", description: "Menu digital bilingue français-arabe pour un restaurant de grillades, consultable par QR code.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.eyup, linkLabel: "Voir le site" },
+    { name: "Maison Mia", year: "2026", status: "live", description: "Page mobile de prise de rendez-vous pour un salon de coiffure et d'esthétique à Oran : WhatsApp, appel et itinéraire.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.mia, linkLabel: "Voir le site" },
+    { name: "Bendenia Food", year: "2026", status: "live", description: "Page mobile de commande par WhatsApp pour un restaurant à Oran.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.bendenia, linkLabel: "Voir le site" },
     { name: "3D Sign Studio", year: "2026", status: "live", description: "Studio en ligne de visualisation 3D d'enseignes pour les agences de signalétique, avec une version Pro par abonnement.", stack: ["Application web 3D"], href: links.studio, linkLabel: "Ouvrir le studio" },
     { name: "StoreIQ", year: "2026", status: "progress", description: "Application de bureau hors-ligne de gestion de stock pour les petits commerces.", stack: ["Tauri (Rust)", "React", "SQLite"], href: links.storeiq, linkLabel: "Code source" },
     { name: "SoukB2B", year: "2026", status: "progress", description: "Place de marché B2B qui relie fournisseurs et e-commerçants algériens.", stack: ["Next.js", "Supabase"], href: links.souk, linkLabel: "Code source" },
@@ -320,9 +334,11 @@ export const en: Cv = {
   heroLead: "I build for the screen",
   heroAccent: "and the street.",
   heroText:
-    "I have designed and shipped websites and web apps for Algerian businesses since 2023, and I prepare signs in a production workshop. I am applying for a Master's abroad to go deeper into software engineering.",
+    "I have designed and shipped websites and web apps for Algerian businesses since 2023, and I prepared signs in a production workshop in 2026. I am applying for a Master's abroad to go deeper into software engineering.",
   ctaPrimary: "See the projects",
   ctaSecondary: "Get in touch",
+  ctaCv: "CV (PDF, French)",
+  signageLink: "Full signage portfolio",
   figCaption: "FIG. 01 — Initials as illuminated channel letters",
   figHint: "Drag to rotate",
   disciplines: ["Web", "AI", "Signage"],
@@ -346,7 +362,7 @@ export const en: Cv = {
     work: "Workshop",
     workTitle: "From screen to facade.",
     workLead:
-      "Work produced at MB Pub in Oran in 2026, where I prepare mock-ups and production files and work in the workshop. Sizes are the print sizes on the production files.",
+      "Work produced at MB Pub in Oran in 2026, where I prepared mock-ups and production files and worked in the workshop. Sizes are the print sizes on the production files.",
     skills: "Skills",
     languages: "Languages",
     contact: "Contact",
@@ -360,7 +376,7 @@ export const en: Cv = {
     all: "All",
     installed: "Installed",
     print: "Print files",
-    updated: "Updated November 2026",
+    updated: "Updated December 2026",
     status: { live: "Live", progress: "In progress", done: "Completed", academic: "Academic" },
   },
   softSkills: [
@@ -402,7 +418,7 @@ export const en: Cv = {
   ],
   experience: [
     {
-      period: "Since June 2026",
+      period: "June – Nov. 2026",
       title: "Graphic design, production and web development",
       place: "MB Pub, signage and printing agency, Oran",
       points: [
@@ -431,6 +447,11 @@ export const en: Cv = {
     },
   ],
   projects: [
+    { name: "Meat Love", year: "2026", status: "live", description: "Online menu for a smokehouse and grill restaurant: photos, prices, dish names in French and Arabic, ordering and call buttons.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.meat, linkLabel: "Visit site" },
+    { name: "Wonder Food's Maraval", year: "2026", status: "live", description: "Mobile QR menu for a crêpe, waffle and dessert shop in Oran, with categories, photos and prices.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.wonder, linkLabel: "Visit site" },
+    { name: "Eyüp Sultan", year: "2026", status: "live", description: "Bilingual French and Arabic digital menu for a grill restaurant, opened by QR code.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.eyup, linkLabel: "Visit site" },
+    { name: "Maison Mia", year: "2026", status: "live", description: "Mobile booking page for a hair and beauty salon in Oran: WhatsApp, call and directions.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.mia, linkLabel: "Visit site" },
+    { name: "Bendenia Food", year: "2026", status: "live", description: "Mobile WhatsApp ordering page for a restaurant in Oran.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.bendenia, linkLabel: "Visit site" },
     { name: "3D Sign Studio", year: "2026", status: "live", description: "Online studio for 3D visualisation of signs, built for signage agencies, with a subscription Pro plan.", stack: ["3D web application"], href: links.studio, linkLabel: "Open the studio" },
     { name: "StoreIQ", year: "2026", status: "progress", description: "Offline desktop inventory management application for small shops.", stack: ["Tauri (Rust)", "React", "SQLite"], href: links.storeiq, linkLabel: "Source code" },
     { name: "SoukB2B", year: "2026", status: "progress", description: "B2B marketplace connecting suppliers and e-commerce sellers in Algeria.", stack: ["Next.js", "Supabase"], href: links.souk, linkLabel: "Source code" },
