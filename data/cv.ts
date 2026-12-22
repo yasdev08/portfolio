@@ -111,6 +111,7 @@ const links = {
   eyup: "https://eyup-sultane.vercel.app",
   mia: "https://maisonmia.vercel.app",
   bendenia: "https://bendenia-food.vercel.app",
+  yesir: "https://yesir-design-web.vercel.app",
 };
 
 // Photos of work produced at MB Pub, Oran (2026). Sizes are the print sizes on the production files.
@@ -280,7 +281,7 @@ export const fr: Cv = {
       title: "Développeur web indépendant",
       place: "YESIR DESIGN, Oran et Mascara",
       points: [
-        "Menus digitaux par QR code pour des restaurants : Wonder Food, Eyüp Sultan (bilingue français-arabe)",
+        "Menus digitaux par QR code pour des restaurants : Wonder Food, Meat Love, Eyüp Sultan (bilingue français-arabe)",
         "Site de prise de rendez-vous pour le salon Maison Mia, Oran",
         "Recueil du besoin, proposition commerciale, développement, déploiement sur Vercel et suivi du client",
         "Campagnes Meta Ads et supports visuels pour des commerces locaux",
@@ -294,11 +295,15 @@ export const fr: Cv = {
     },
   ],
   projects: [
+    { name: "YESIR DESIGN", year: "2026", status: "live", description: "Site de ma marque de services web et signalétique, en français, arabe (RTL) et anglais.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/fr`, linkLabel: "Voir le site" },
     { name: "Meat Love", year: "2026", status: "live", description: "Menu en ligne d'un restaurant smokehouse et grill : photos, prix, noms en français et en arabe, commande et appel.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.meat, linkLabel: "Voir le site" },
     { name: "Wonder Food's Maraval", year: "2026", status: "live", description: "Menu QR mobile d'une enseigne de crêpes, gaufres et desserts à Oran, avec catégories, photos et prix.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.wonder, linkLabel: "Voir le site" },
     { name: "Eyüp Sultan", year: "2026", status: "live", description: "Menu digital bilingue français-arabe pour un restaurant de grillades, consultable par QR code.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.eyup, linkLabel: "Voir le site" },
     { name: "Maison Mia", year: "2026", status: "live", description: "Page mobile de prise de rendez-vous pour un salon de coiffure et d'esthétique à Oran : WhatsApp, appel et itinéraire.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.mia, linkLabel: "Voir le site" },
     { name: "Bendenia Food", year: "2026", status: "live", description: "Page mobile de commande par WhatsApp pour un restaurant à Oran.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.bendenia, linkLabel: "Voir le site" },
+    { name: "Cyno Protection Service", year: "2024", status: "done", description: "Site vitrine d'une société de sécurité privée en France : services, demande de devis et contact WhatsApp.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/fr/projets/cyno-protection-service`, linkLabel: "Voir le projet" },
+    { name: "Maison Crousty", year: "2026", status: "done", description: "Menu animé sur trois écrans TV 4K pour le comptoir d'un fast-food à Oran, avec photos et prix.", stack: ["Menu TV", "Animation 4K"], href: `${links.yesir}/fr/projets/maison-crousty`, linkLabel: "Voir le projet" },
+    { name: "Dr Meglali", year: "2026", status: "done", description: "Enseigne en lettres 3D rétroéclairées pour un cabinet médical à Oran : du croquis du client à la maquette 3D, puis à la pose.", stack: ["Maquette 3D", "Lettres LED"], href: `${links.yesir}/fr/projets/dr-meglali`, linkLabel: "Voir le projet" },
     { name: "3D Sign Studio", year: "2026", status: "live", description: "Studio en ligne de visualisation 3D d'enseignes pour les agences de signalétique, avec une version Pro par abonnement.", stack: ["Application web 3D"], href: links.studio, linkLabel: "Ouvrir le studio" },
     { name: "StoreIQ", year: "2026", status: "progress", description: "Application de bureau hors-ligne de gestion de stock pour les petits commerces.", stack: ["Tauri (Rust)", "React", "SQLite"], href: links.storeiq, linkLabel: "Code source" },
     { name: "SoukB2B", year: "2026", status: "progress", description: "Place de marché B2B qui relie fournisseurs et e-commerçants algériens.", stack: ["Next.js", "Supabase"], href: links.souk, linkLabel: "Code source" },
@@ -433,7 +438,7 @@ export const en: Cv = {
       title: "Freelance web developer",
       place: "YESIR DESIGN, Oran and Mascara",
       points: [
-        "QR-code digital menus for restaurants: Wonder Food, Eyüp Sultan (French and Arabic)",
+        "QR-code digital menus for restaurants: Wonder Food, Meat Love, Eyüp Sultan (French and Arabic)",
         "Booking site for the Maison Mia salon, Oran",
         "Requirements, commercial proposal, development, deployment on Vercel and client follow-up",
         "Meta Ads campaigns and visual assets for local businesses",
@@ -447,11 +452,15 @@ export const en: Cv = {
     },
   ],
   projects: [
+    { name: "YESIR DESIGN", year: "2026", status: "live", description: "Website for my web and signage services brand, in French, Arabic (RTL) and English.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/en`, linkLabel: "Visit site" },
     { name: "Meat Love", year: "2026", status: "live", description: "Online menu for a smokehouse and grill restaurant: photos, prices, dish names in French and Arabic, ordering and call buttons.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.meat, linkLabel: "Visit site" },
     { name: "Wonder Food's Maraval", year: "2026", status: "live", description: "Mobile QR menu for a crêpe, waffle and dessert shop in Oran, with categories, photos and prices.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.wonder, linkLabel: "Visit site" },
     { name: "Eyüp Sultan", year: "2026", status: "live", description: "Bilingual French and Arabic digital menu for a grill restaurant, opened by QR code.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.eyup, linkLabel: "Visit site" },
     { name: "Maison Mia", year: "2026", status: "live", description: "Mobile booking page for a hair and beauty salon in Oran: WhatsApp, call and directions.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.mia, linkLabel: "Visit site" },
     { name: "Bendenia Food", year: "2026", status: "live", description: "Mobile WhatsApp ordering page for a restaurant in Oran.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: links.bendenia, linkLabel: "Visit site" },
+    { name: "Cyno Protection Service", year: "2024", status: "done", description: "Business website for a private security company in France: services, quote requests and WhatsApp contact.", stack: ["Next.js", "TypeScript", "Tailwind CSS"], href: `${links.yesir}/en/projets/cyno-protection-service`, linkLabel: "View project" },
+    { name: "Maison Crousty", year: "2026", status: "done", description: "Animated menu on three 4K TV screens for the counter of a fast-food restaurant in Oran, with photos and prices.", stack: ["TV menu", "4K animation"], href: `${links.yesir}/en/projets/maison-crousty`, linkLabel: "View project" },
+    { name: "Dr Meglali", year: "2026", status: "done", description: "Backlit 3D-letter sign for a medical practice in Oran: from the client's sketch to a 3D mock-up, then installation.", stack: ["3D mock-up", "LED letters"], href: `${links.yesir}/en/projets/dr-meglali`, linkLabel: "View project" },
     { name: "3D Sign Studio", year: "2026", status: "live", description: "Online studio for 3D visualisation of signs, built for signage agencies, with a subscription Pro plan.", stack: ["3D web application"], href: links.studio, linkLabel: "Open the studio" },
     { name: "StoreIQ", year: "2026", status: "progress", description: "Offline desktop inventory management application for small shops.", stack: ["Tauri (Rust)", "React", "SQLite"], href: links.storeiq, linkLabel: "Source code" },
     { name: "SoukB2B", year: "2026", status: "progress", description: "B2B marketplace connecting suppliers and e-commerce sellers in Algeria.", stack: ["Next.js", "Supabase"], href: links.souk, linkLabel: "Source code" },
