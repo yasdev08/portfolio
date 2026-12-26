@@ -9,8 +9,8 @@ export const contact = {
   phoneHref: "+213555343765",
   github: "https://github.com/yasdev08",
   githubLabel: "github.com/yasdev08",
-  linkedin: "https://www.linkedin.com/in/yasser-mechrem-306358209/",
-  linkedinLabel: "linkedin.com/in/yasser-mechrem",
+  linkedin: "https://www.linkedin.com/in/yasser-mech/",
+  linkedinLabel: "linkedin.com/in/yasser-mech",
   site: "https://yasserm.vercel.app",
 };
 
@@ -313,7 +313,7 @@ export const fr: Cv = {
     { name: "Site MB Pub", image: "mb-pub", year: "2026", status: "done", description: "Site vitrine et portfolio d'une agence de signalétique et d'impression à Oran.", stack: ["Next.js"], href: links.mbpub, linkLabel: "Code source" },
     { name: "Tips Prediction", image: "tips-prediction", year: "2026", status: "done", description: "Machine learning de bout en bout : comparaison de modèles de régression pour prédire un pourboire, avec une interface de démonstration.", stack: ["Python", "Gradio"], href: links.tips, linkLabel: "Code source" },
     { name: "Sorting Algorithms Analyser", image: "sorting-algos", year: "2025", status: "done", description: "Comparaison et visualisation des performances d'algorithmes de tri selon la taille des données.", stack: ["Next.js", "TypeScript"], href: links.sorting, linkLabel: "Code source" },
-    { name: "Scriptily", image: "scriptily", year: "2024", status: "done", description: "Générateur de scripts publicitaires par IA pour des produits e-commerce.", stack: ["Hugging Face (GPT-2, T5)", "TypeScript"], href: links.scriptily, linkLabel: "Code source" },
+    { name: "Scriptily", image: "scriptily", year: "2024", status: "done", description: "Générateur de scripts publicitaires par IA pour des produits e-commerce.", stack: ["Hugging Face Inference", "TypeScript"], href: links.scriptily, linkLabel: "Code source" },
     { name: "Swift Click", year: "2023", status: "academic", description: "Plateforme de dropshipping, projet de fin d'études de licence.", stack: ["Application web"] },
   ],
   work: workBase.map((w) => ({ ...w, spec: specFr[w.file] })),
@@ -471,7 +471,7 @@ export const en: Cv = {
     { name: "MB Pub website", image: "mb-pub", year: "2026", status: "done", description: "Website and portfolio for a signage and printing agency in Oran.", stack: ["Next.js"], href: links.mbpub, linkLabel: "Source code" },
     { name: "Tips Prediction", image: "tips-prediction", year: "2026", status: "done", description: "End-to-end machine learning project comparing regression models to predict restaurant tips, with a demo interface.", stack: ["Python", "Gradio"], href: links.tips, linkLabel: "Source code" },
     { name: "Sorting Algorithms Analyser", image: "sorting-algos", year: "2025", status: "done", description: "Compares and visualises the performance of sorting algorithms across input sizes.", stack: ["Next.js", "TypeScript"], href: links.sorting, linkLabel: "Source code" },
-    { name: "Scriptily", image: "scriptily", year: "2024", status: "done", description: "AI generator of advertising scripts for e-commerce products.", stack: ["Hugging Face (GPT-2, T5)", "TypeScript"], href: links.scriptily, linkLabel: "Source code" },
+    { name: "Scriptily", image: "scriptily", year: "2024", status: "done", description: "AI generator of advertising scripts for e-commerce products.", stack: ["Hugging Face Inference", "TypeScript"], href: links.scriptily, linkLabel: "Source code" },
     { name: "Swift Click", year: "2023", status: "academic", description: "Dropshipping platform, Bachelor's final-year project.", stack: ["Web application"] },
   ],
   work: workBase.map((w) => ({ ...w, spec: specEn[w.file] })),
